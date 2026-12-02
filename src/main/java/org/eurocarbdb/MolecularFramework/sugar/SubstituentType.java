@@ -55,9 +55,10 @@ public enum SubstituentType
     R_CARBOXYETHYL("(r)-carboxyethyl",1,1, false),
     S_CARBOXYETHYL("(s)-carboxyethyl",1,1, false),
     N_METHYLCARBAMOYL("n-methyl-carbamoyl",1,1, false),
-    PHOSPHO_ETHANOLAMINE("phospho-ethanolamine",1,2, false),    
+    PHOSPHO_ETHANOLAMINE("phospho-ethanolamine",1,2, false),
     DIPHOSPHO_ETHANOLAMINE("diphospho-ethanolamine",1,2, false),
     PHOSPHO_CHOLINE("phospho-choline",1,1, false),
+    METHYLPHOSPHATE("methyl-phosphate",1,2, false), // added by Masaaki Matsubara 12/02/2026
     X_LACTATE("(x)-lactate",1,2, false),
 //    X_PYRUVATE("(x)-pyruvate",2,2, false),  
     R_1_HYDROXYMETHYL("(r)-1-hydroxymethyl",1,1, false),
